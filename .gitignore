@@ -1,0 +1,6 @@
+node_modules/
+responsive-results/browser-profile/
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,1442 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 320,
+    "viewport": 320,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "dialog": {
+      "left": 14,
+      "right": 306,
+      "width": 320,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 14,
+      "right": 306,
+      "width": 320,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 14,
+      "right": 306,
+      "width": 320,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 14,
+      "right": 306,
+      "width": 320,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 14,
+      "right": 306,
+      "width": 320,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 375,
+    "viewport": 375,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "dialog": {
+      "left": 14,
+      "right": 361,
+      "width": 375,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 14,
+      "right": 361,
+      "width": 375,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 14,
+      "right": 361,
+      "width": 375,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 14,
+      "right": 361,
+      "width": 375,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 375,
+    "height": 667,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 14,
+      "right": 361,
+      "width": 375,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 390,
+    "viewport": 390,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dialog": {
+      "left": 14,
+      "right": 376,
+      "width": 390,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 14,
+      "right": 376,
+      "width": 390,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 14,
+      "right": 376,
+      "width": 390,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 14,
+      "right": 376,
+      "width": 390,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 14,
+      "right": 376,
+      "width": 390,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 667,
+    "viewport": 667,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "dialog": {
+      "left": 68.5,
+      "right": 598.5,
+      "width": 667,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 68.5,
+      "right": 598.5,
+      "width": 667,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 68.5,
+      "right": 598.5,
+      "width": 667,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 68.5,
+      "right": 598.5,
+      "width": 667,
+      "scrollable": true
+    }
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 68.5,
+      "right": 598.5,
+      "width": 667,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 753,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 768,
+    "viewport": 768,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dialog": {
+      "left": 119,
+      "right": 649,
+      "width": 768,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 119,
+      "right": 649,
+      "width": 768,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 119,
+      "right": 649,
+      "width": 768,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 119,
+      "right": 649,
+      "width": 768,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 119,
+      "right": 649,
+      "width": 768,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 805,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 805,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 805,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 820,
+    "viewport": 820,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "dialog": {
+      "left": 145,
+      "right": 675,
+      "width": 820,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 145,
+      "right": 675,
+      "width": 820,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 145,
+      "right": 675,
+      "width": 820,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 145,
+      "right": 675,
+      "width": 820,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 145,
+      "right": 675,
+      "width": 820,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 1009,
+    "viewport": 1024,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dialog": {
+      "left": 239.5,
+      "right": 769.5,
+      "width": 1024,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 239.5,
+      "right": 769.5,
+      "width": 1024,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 239.5,
+      "right": 769.5,
+      "width": 1024,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 239.5,
+      "right": 769.5,
+      "width": 1024,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 239.5,
+      "right": 769.5,
+      "width": 1024,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 1265,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 1265,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 1265,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 1280,
+    "viewport": 1280,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "dialog": {
+      "left": 375,
+      "right": 905,
+      "width": 1280,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 375,
+      "right": 905,
+      "width": 1280,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 375,
+      "right": 905,
+      "width": 1280,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 375,
+      "right": 905,
+      "width": 1280,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 375,
+      "right": 905,
+      "width": 1280,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 1425,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 1425,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 1425,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 1440,
+    "viewport": 1440,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dialog": {
+      "left": 455,
+      "right": 985,
+      "width": 1440,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 455,
+      "right": 985,
+      "width": 1440,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 455,
+      "right": 985,
+      "width": 1440,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 455,
+      "right": 985,
+      "width": 1440,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 455,
+      "right": 985,
+      "width": 1440,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "tk",
+    "view": "overview",
+    "pageWidth": 1905,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "tk",
+    "view": "products",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "tk",
+    "view": "sales",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "ru",
+    "view": "overview",
+    "pageWidth": 1905,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "ru",
+    "view": "products",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "ru",
+    "view": "sales",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "en",
+    "view": "overview",
+    "pageWidth": 1905,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "en",
+    "view": "products",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "language": "en",
+    "view": "sales",
+    "pageWidth": 1920,
+    "viewport": 1920,
+    "overflow": [],
+    "settingsVisible": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dialog": {
+      "left": 695,
+      "right": 1225,
+      "width": 1920,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dialogId": "saleDialog",
+    "dialog": {
+      "left": 695,
+      "right": 1225,
+      "width": 1920,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dialogId": "settingsDialog",
+    "dialog": {
+      "left": 695,
+      "right": 1225,
+      "width": 1920,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dialogId": "detailDialog",
+    "dialog": {
+      "left": 695,
+      "right": 1225,
+      "width": 1920,
+      "scrollable": false
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dialogId": "confirmDialog",
+    "dialog": {
+      "left": 695,
+      "right": 1225,
+      "width": 1920,
+      "scrollable": false
+    }
+  }
+]
