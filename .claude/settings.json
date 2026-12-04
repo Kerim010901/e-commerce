@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Projects/Diploma works\" && ls -la; echo \"---ABAT---\"; ls -la Abat 2>&1 | head -60)",
+      "Read(//c/Projects/Diploma works/**)"
+    ]
+  }
+}

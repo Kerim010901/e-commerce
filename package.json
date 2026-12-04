@@ -1,10 +1,32 @@
 {
-  "name": "dukan-frontend",
-  "version": "1.0.0",
+  "name": "fresora",
   "private": true,
+  "version": "1.0.0",
+  "description": "FRESORA — premium organic online supermarket (React + TypeScript + Vite frontend)",
+  "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "check": "node --check app.js && node --check server.js",
-    "test": "node frontend.test.cjs"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --pretty"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.0",
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "lucide-react": "1.70.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "24.19.3",
+    "@types/react": "19.3.1",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vite-plugin-singlefile": "2.3.4"
   }
 }
